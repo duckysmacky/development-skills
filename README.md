@@ -1,6 +1,6 @@
 # Development skills
 
-![version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fduckysmacky%2Fdevelopment-skills%2Fmaster%2F.claude-plugin%2Fplugin.json&query=%24.version&label=version)
+[![version](https://badgen.net/github/tag/duckysmacky/development-skills?label=version&color=blue)](https://github.com/duckysmacky/development-skills/releases/latest)
 
 > Practical agent skills for common day-to-day development workflows
 
@@ -32,18 +32,6 @@ My personal hand-curated agent skills which I use for my development workflows, 
 
 /init-release-workflow           # add a release workflow to the current project
 ```
-
-## Agents
-
-`consultant` is a read-only advisor which `/consult` uses when you ask for an independent opinion.
-
-Claude Code and Antigravity get it with the plugin. Codex plugins cannot bundle agents, so copy it from a clone of this repository:
-
-```sh
-cp codex/agents/consultant.toml ~/.codex/agents/
-```
-
-In Codex it only has an instruction not to edit files. Run the session in read-only mode to enforce that.
 
 ## Install
 
@@ -77,3 +65,14 @@ The [`skills`](https://github.com/vercel-labs/skills) CLI supports Claude Code, 
 npx skills add duckysmacky/development-skills
 ```
 
+## Agents
+
+`consultant` is a read-only advisor which `/consult` uses when you ask for an independent opinion.
+
+Claude Code and Antigravity get it with the plugin. Codex plugins cannot bundle agents, so copy it from a clone of this repository:
+
+```sh
+cp codex/agents/consultant.toml ~/.codex/agents/
+```
+
+In Codex it only has an instruction not to edit files. Run the session in read-only mode to enforce that.
