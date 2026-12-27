@@ -1,6 +1,8 @@
 # Development skills
 
-My personal skills which I use for day-to-day development. Hand-curated and self-contained for most common workflows
+Practical agent skills for common day-to-day development workflows
+
+My personal hand-curated agent skills which I use for my development workflows, simple and self-contained for most common tasks.
 
 ## Skills
 
@@ -12,9 +14,9 @@ My personal skills which I use for day-to-day development. Hand-curated and self
 | `consult` | Answers questions and gives critique and suggestions about your code or ideas, without editing files. |
 | `init-release-workflow` | Adds a GitHub Actions workflow for Docker projects: publishes images to GHCR and drafts a release on `v*` tags. |
 
-*In Codex skills are invoked as `$<skill>` instead of `/<skill>`*
-
 ### Usage
+
+*In Codex skills are invoked as `$<skill>` instead of `/<skill>`*
 
 ```
 /generate-changelog              # from the latest tag to HEAD
@@ -24,7 +26,7 @@ My personal skills which I use for day-to-day development. Hand-curated and self
 
 /plugin-publish                  # prepare the current repo for publishing
 
-/consult is this design sound?    # ask or get advice, no edits
+/consult is this design sound?   # ask or get advice, no edits
 
 /init-release-workflow           # add a release workflow to the current project
 ```
@@ -47,14 +49,14 @@ In Codex it only has an instruction not to edit files. Run the session in read-o
 
 ```sh
 claude plugin marketplace add duckysmacky/duckysmacky-plugin-marketplace
-claude plugin install dev-skills@duckysmacky
+claude plugin install development-skills@duckysmacky
 ```
 
 ### Codex
 
 ```sh
 codex plugin marketplace add duckysmacky/duckysmacky-plugin-marketplace
-codex plugin add dev-skills@duckysmacky
+codex plugin add development-skills@duckysmacky
 ```
 
 ### Antigravity

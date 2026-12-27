@@ -1,7 +1,7 @@
 {
-  "name": "dev-skills",
+  "name": "development-skills",
   "version": "1.0.0",
-  "description": "Generic development skills: changelog generation, version bumping, release workflows, consulting and preparing skills or plugins for publishing.",
+  "description": "Practical agent skills for common day-to-day development workflows",
   "author": {
     "name": "duckysmacky",
     "url": "https://github.com/duckysmacky"
