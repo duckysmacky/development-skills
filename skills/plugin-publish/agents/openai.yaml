@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plugin publish"
+  short_description: "Prepare a skill or plugin repo for publishing."
+  default_prompt: "Use $plugin-publish to get this repo ready to publish."
