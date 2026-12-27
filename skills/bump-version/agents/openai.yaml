@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bump version"
+  short_description: "Update the version, changelog, commit and tag."
+  default_prompt: "Use $bump-version to release the next patch version of this project."
