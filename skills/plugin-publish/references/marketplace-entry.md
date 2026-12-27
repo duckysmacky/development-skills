@@ -29,6 +29,6 @@ For a plugin in a subfolder use `"source": { "source": "git-subdir", "url": "htt
 ```
 Subfolder: `"source": "git-subdir"` with `"path": "./<subdir>"`. Categories differ in case between the two files (`development` vs `Development`); copy the neighbours.
 
-3. `README.md` table: add `| \`<plugin>\` | v<version> | <description> | [<handle>/<repo>](https://github.com/<handle>/<repo>) |`.
+3. `README.md` table: add `| \`<plugin>\` | [![version](https://badgen.net/github/tag/<handle>/<repo>?label=version&color=blue)](https://github.com/<handle>/<repo>/releases/latest) | <description> | [<handle>/<repo>](https://github.com/<handle>/<repo>) |`.
 
 Skip a manifest if the plugin does not support that agent. Show `git diff` and stop.

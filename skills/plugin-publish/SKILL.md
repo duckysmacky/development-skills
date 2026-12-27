@@ -25,6 +25,16 @@ Without a marketplace, document only direct installs from the plugin repo (`npx 
 - No per-repo marketplace files (`.claude-plugin/marketplace.json`, `.agents/plugins/marketplace.json`) in the plugin repo.
 - Do not invent facts about the plugin: license, repo URL, author. Take them from git remotes, existing manifests and the user's other plugins, and ask when unknown. For a LICENSE copyright holder use `<handle>`, never a personal name pulled from git config or the marketplace owner field, and flag it in the report.
 
+## Plugin standard
+
+Every plugin repo follows it:
+- **Version pill**, from the latest release tag. Use badgen, because shields.io GitHub endpoints timed out:
+  `[![version](https://badgen.net/github/tag/<handle>/<repo>?label=version&color=blue)](https://github.com/<handle>/<repo>/releases/latest)`
+- **README order**: title, version pill, `>` tagline equal to the manifest description, short intro, Skills table, Usage, Install, then plugin-specific sections. Install lists only the platforms that apply, in this order: Claude Code, Claude app, Codex, ChatGPT app, Antigravity, Gemini app, Other agents.
+- **Release workflow**: `.github/workflows/release.yml`, from `assets/release.yml`. On `v*` tags it checks that every `.*-plugin/plugin.json` version equals the tag and drafts a release. For chat-app skills it also attaches `<skill>.zip`.
+- **LICENSE**: ask which.
+- **Manifests**: the same field set in all of them.
+
 ## Steps
 
 ### 1. Inspect
@@ -45,13 +55,14 @@ Read `references/manifests.md` for layout rules and templates.
 - **Codex**: `.codex-plugin/plugin.json` and `skills/<name>/agents/openai.yaml`. Check the installed Codex CLI and its docs rather than memory, because the fields change.
 - **Antigravity**: `.antigravity-plugin/plugin.json`. Check `agy plugin --help` and the current docs the same way.
 - **Chat apps**: if chosen, check each skill against `references/chat-apps.md`.
+- **Release workflow**: copy `assets/release.yml`, fill in the placeholders and drop what does not apply. Ask before changing an existing release workflow.
 - **Other agents**: nothing extra beyond portable skills. Check that every `SKILL.md` works without Claude-only features and note what `npx skills` cannot install (hooks, mods, MCP servers).
 
 ### 4. Document
-Read `references/readme-install.md`. Add or update an **Install** section with one subsection per chosen platform, taking the wording from the marketplace README you read in step 1 (names, commands and menu paths change). If the plugin ships hooks, say what each agent needs (Codex requires trusting them once in `/hooks`) and that `npx skills` / `bunx skills` installs skills only. Keep the README's existing sections and tone.
+Lay the README out as in the plugin standard, including the version pill. Read `references/readme-install.md`. Add or update an **Install** section with one subsection per chosen platform, taking the wording from the marketplace README you read in step 1 (names, commands and menu paths change). If the plugin ships hooks, say what each agent needs (Codex requires trusting them once in `/hooks`) and that `npx skills` / `bunx skills` installs skills only. Keep the README's existing sections and tone.
 
 ### 5. Verify
-- Every JSON file parses; versions in all plugin manifests match; manifest paths exist.
+- Every JSON file and the release workflow parse; versions in all plugin manifests match; manifest paths exist.
 - `claude plugin validate .` passes (warnings about license/icon are fine to report, not to invent).
 - `agy plugin validate --strict .` passes, if Antigravity is supported.
 - Test installs that do not touch the user's real config: `HOME=<tmp> agy plugin install <repo path>`; `CODEX_HOME=<tmp>` with a temporary local marketplace; `npx skills add <repo path> --list`.

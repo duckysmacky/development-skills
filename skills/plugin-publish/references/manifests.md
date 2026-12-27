@@ -17,6 +17,8 @@ One repo, several agents. The default is a single plugin root holding all manife
 
 Skill folders are self-contained: `npx skills add` copies only `skills/<name>/`, so scripts and templates a skill needs must be inside it.
 
+All manifests carry the same fields: `name`, `displayName` (not in the Codex one, whose schema has no such field), `version`, `description`, `author`, `homepage`, `repository`, `license`, `keywords`. Component paths (`skills`, `hooks`, `mcpServers`, `agents`) differ per agent.
+
 ## `.claude-plugin/plugin.json`
 
 ```json
@@ -53,6 +55,8 @@ Plus `"hooks": "./hooks/codex.json"` and `"mcpServers": "./codex.mcp.json"` wher
 
 Same fields as the Claude manifest, plus `"$schema": "https://antigravity.google/schemas/v1/plugin.json"`. Skills in `skills/` are found automatically. In a repo that also ships other manifests it goes in this folder, not at the root. Docs: https://antigravity.google/docs/build-plugins
 
+A plugin in a repo subfolder installs with `agy plugin install https://github.com/<handle>/<repo>/tree/<branch>/<subdir>`.
+
 ## `skills/<name>/agents/openai.yaml` (Codex per-skill metadata)
 
 ```yaml
@@ -63,4 +67,4 @@ interface:
 ```
 
 ## Versions
-Start at `1.0.0`. Keep all plugin manifests on the same version. The marketplace README table also lists the version (step 6).
+Start at `1.0.0`. Keep all plugin manifests on the same version. Release tags are `v<version>`.
