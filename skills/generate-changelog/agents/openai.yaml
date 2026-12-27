@@ -1,0 +1,4 @@
+interface:
+  display_name: "Generate changelog"
+  short_description: "Write release notes from git history."
+  default_prompt: "Use $generate-changelog to write release notes from the commits since the latest tag."
