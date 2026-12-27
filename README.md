@@ -1,6 +1,8 @@
 # Development skills
 
-Practical agent skills for common day-to-day development workflows
+![version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fduckysmacky%2Fdevelopment-skills%2Fmaster%2F.claude-plugin%2Fplugin.json&query=%24.version&label=version)
+
+> Practical agent skills for common day-to-day development workflows
 
 My personal hand-curated agent skills which I use for my development workflows, simple and self-contained for most common tasks.
 
