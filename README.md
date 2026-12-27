@@ -9,6 +9,7 @@ My personal skills which I use for day-to-day development. Hand-curated and self
 | `generate-changelog` | Turns git commit history into a plain-language changelog grouped as Added / Changed / Removed / Fixed, ready to paste into a release description. |
 | `bump-version` | Updates the version across the project, updates `CHANGELOG.md`, commits as `Bump to vX` and tags it. Does not push. |
 | `plugin-publish` | Prepares a skill or plugin repo for publishing: manifests for Claude Code, Codex and Antigravity, install instructions and a marketplace entry. |
+| `consult` | Answers questions and gives critique and suggestions about your code or ideas, without editing files. |
 
 *In Codex skills are invoked as `$<skill>` instead of `/<skill>`*
 
@@ -21,7 +22,21 @@ My personal skills which I use for day-to-day development. Hand-curated and self
 /bump-version patch              # or minor, major, or an exact version like 1.5.2
 
 /plugin-publish                  # prepare the current repo for publishing
+
+/consult is this design sound?    # ask or get advice, no edits
 ```
+
+## Agents
+
+`consultant` is a read-only advisor which `/consult` uses when you ask for an independent opinion.
+
+Claude Code and Antigravity get it with the plugin. Codex plugins cannot bundle agents, so copy it from a clone of this repository:
+
+```sh
+cp codex/agents/consultant.toml ~/.codex/agents/
+```
+
+In Codex it only has an instruction not to edit files. Run the session in read-only mode to enforce that.
 
 ## Install
 

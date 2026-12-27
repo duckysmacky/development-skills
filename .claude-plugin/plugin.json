@@ -2,7 +2,7 @@
   "name": "dev-skills",
   "displayName": "Development Skills",
   "version": "1.0.0",
-  "description": "Generic development skills: changelog generation, version bumping and preparing skills or plugins for publishing.",
+  "description": "Generic development skills: changelog generation, version bumping, consulting and preparing skills or plugins for publishing.",
   "author": {
     "name": "duckysmacky",
     "url": "https://github.com/duckysmacky"
@@ -10,5 +10,6 @@
   "homepage": "https://github.com/duckysmacky/development-skills",
   "repository": "https://github.com/duckysmacky/development-skills",
   "license": "MIT",
+  "agents": ["./claude/agents/consultant.md"],
   "keywords": ["development", "changelog", "release-notes", "git"]
 }

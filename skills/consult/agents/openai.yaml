@@ -1,0 +1,4 @@
+interface:
+  display_name: "Consult"
+  short_description: "Answers and critique, without editing files."
+  default_prompt: "Use $consult to review my approach and suggest improvements."
