@@ -10,6 +10,7 @@ My personal skills which I use for day-to-day development. Hand-curated and self
 | `bump-version` | Updates the version across the project, updates `CHANGELOG.md`, commits as `Bump to vX` and tags it. Does not push. |
 | `plugin-publish` | Prepares a skill or plugin repo for publishing: manifests for Claude Code, Codex and Antigravity, install instructions and a marketplace entry. |
 | `consult` | Answers questions and gives critique and suggestions about your code or ideas, without editing files. |
+| `init-release-workflow` | Adds a GitHub Actions workflow for Docker projects: publishes images to GHCR and drafts a release on `v*` tags. |
 
 *In Codex skills are invoked as `$<skill>` instead of `/<skill>`*
 
@@ -24,6 +25,8 @@ My personal skills which I use for day-to-day development. Hand-curated and self
 /plugin-publish                  # prepare the current repo for publishing
 
 /consult is this design sound?    # ask or get advice, no edits
+
+/init-release-workflow           # add a release workflow to the current project
 ```
 
 ## Agents

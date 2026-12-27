@@ -1,0 +1,4 @@
+interface:
+  display_name: "Init release workflow"
+  short_description: "Add a Docker release workflow to the project."
+  default_prompt: "Use $init-release-workflow to set up releases for this project."
