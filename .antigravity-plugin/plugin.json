@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "development-skills",
   "displayName": "Development Skills",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Practical agent skills for common day-to-day development workflows",
   "author": {
     "name": "duckysmacky",
