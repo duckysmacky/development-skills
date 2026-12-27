@@ -1,0 +1,12 @@
+{
+  "name": "dev-skills",
+  "version": "1.0.0",
+  "description": "Generic development skills, starting with plain-language changelog generation from git history.",
+  "author": {
+    "name": "duckysmacky",
+    "url": "https://github.com/duckysmacky"
+  },
+  "repository": "https://github.com/duckysmacky/development-skills",
+  "license": "MIT",
+  "skills": "./skills/"
+}
